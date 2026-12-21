@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"id": 3513, "eu": "F", "efta": "F", "cc": "F", "oth": "T", "co": "T", "ps": 0}, "geometry": {"type": "LineString", "coordinates": [[-877874, 11448077], [-900435, 11392934], [-948668, 11407690], [-909373, 11467522], [-877874, 11448077]]}}]}

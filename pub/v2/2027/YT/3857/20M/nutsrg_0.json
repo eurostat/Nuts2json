@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"id": "FR", "na": "France"}, "geometry": {"type": "Polygon", "coordinates": [[[5013873, -1427221], [5040635, -1433982], [5027481, -1456516], [5013873, -1427221]]]}}]}

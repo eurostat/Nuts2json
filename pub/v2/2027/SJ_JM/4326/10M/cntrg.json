@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"id": "SJ", "na": "Svalbard and Jan Mayen"}, "geometry": {"type": "Polygon", "coordinates": [[[-9.014, 70.86], [-8.908, 70.919], [-8.517, 71.015], [-8.17, 71.149], [-8.013, 71.169], [-7.933, 71.138], [-8.074, 71.014], [-8.545, 70.947], [-8.936, 70.848], [-9.014, 70.86]]]}}]}
