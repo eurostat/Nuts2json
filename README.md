@@ -2,15 +2,12 @@
 
 [Nuts2json](https://github.com/eurostat/Nuts2json) provides the [Eurostat NUTS geometries](http://ec.europa.eu/eurostat/web/nuts/overview) as web formats such as [TopoJSON](https://github.com/mbostock/topojson/wiki) and [GeoJSON](http://geojson.org/). It is provided to support the development of statistical web maps of [Eurostat data](http://ec.europa.eu/eurostat/) based on NUTS regions. In a way, it provides a blank map of geometries ready for use with your own data and cartographic style.
 
-[![Example](doc/img/sc_simple.png)](https://bl.ocks.org/jgaffuri/raw/e7e0a76a6e0f851b253d3b1c8fb17ffb?proj=3035&lvl=3&w=1000&s=20M&time=2016)
-[![Example](doc/img/sc_advanced.png)](https://bl.ocks.org/jgaffuri/raw/71d130bf5963c5ffe0a436399f401af3?proj=3035&lvl=3&w=1000&s=20M&time=2016)
+[![Example](doc/img/sc_simple.png)](https://observablehq.com/@eurostat-ws/nuts-regions)
+[![Example](doc/img/sc_advanced.png)](https://observablehq.com/@eurostat-ws/nuts-regions)
 
 See [some examples below](https://github.com/eurostat/Nuts2json#some-examples).
 
 For a faster creation of maps based on Nuts2json, check out [**eurostat-map.js**](https://github.com/eurostat/eurostat-map.js).
-
-For a faster creation of [Dorling cartograms](http://www.dannydorling.org/wp-content/files/dannydorling_publication_id1448.pdf) based on Nuts2json, check out [**NutsDorlingCartogram**](https://github.com/eurostat/NutsDorlingCartogram).
-
 
 
 ## API
@@ -29,14 +26,13 @@ The parameters are:
 
 | Parameter | Supported values | Description |
 | ------------- | ------------- |-------------|
-| `YEAR` | `2024` `2021` `2016` `2013` `2010` | The NUTS version. |
+| `YEAR` | `2027` `2024` `2021` `2016` `2013` `2010` | The NUTS version. |
 | `PROJECTION` | `3035` `3857` `4326` | The coordinate reference system EPSG code. Two projections are provided: European LAEA projection ([EPSG 3035](http://spatialreference.org/ref/epsg/etrs89-etrs-laea/)) and web mercator ([EPSG 3857](http://spatialreference.org/ref/sr-org/7483/)). For statistical maps, it is strongly adviced to use an equal-area projection such as `3035`. Geographic coordinates WGS84 ([EPSG 4326](http://spatialreference.org/ref/epsg/4326/)) are also provided. |
 | `SCALE` | `60M` `20M` `10M` `03M` | The intended map scale factor. The larger the value, the stronger the simplification. For example, for a map width of 1000 pixels, the scale 1:20M is the most suitable. |
 | `NUTS_LEVEL` | `0` `1` `2` `3` | The NUTS level to display, from national (NUTS_LEVEL=`0`) to local level (NUTS_LEVEL=`3`). |
 | `TYPE` | `nutsrg` `nutsbn` `cntrg` `cntbn` `gra` | For GeoJSON format, the feature type has to be specified. The available feature types are described below. For NUTS feature types (`nutsrg` and `nutsbn`), the `NUTS_LEVEL` to be displayed on the map has to be specified.  |
 
 For additional projections, formats, scales, etc., feel free to [ask](https://github.com/eurostat/Nuts2json/issues/new) !
-
 
 
 ### Feature types
